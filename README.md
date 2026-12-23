@@ -1,3 +1,4 @@
+```bash
 ┌──(rzdhop㉿github)-[~]
 └─$ neofetch
              .---.            rzdhop@github
@@ -6,7 +7,7 @@
            [  ]  :[|          Tools: IDA, Ghidra, WinDbg, YARA
            |__| I=[|          Blog: https://vrdu.notion.site/rekw-part-1
            / / ____|          Motto: "Learn hard, BSOD hard"
-          |-/.____.'          Dev @ Adversium | ex MS-SIS @ ESIEA, Veolia, CERT TotalEnergies
+          |-/.____.'          ex MS-SIS @ ESIEA, Veolia, CERT TotalEnergies
          /___\ /___\
 
 ┌──(rzdhop㉿github)-[~]
@@ -115,7 +116,7 @@ Communication :
 
 ⚠️ Utilisation prévue avec kdmapper (no DriverEntry STD)
 
-Client : Menu terminal pour les envois d'IOCTL 
+Client : Menu terminal pour les envois d'IOCTL
 Driver : Là où toute la logique opère
 
 ┌──(rzdhop㉿github)-[~/projects]
@@ -124,3 +125,4 @@ Driver : Là où toute la logique opère
 [+] Defense : piéger les agents IA qui attaquent (honeypot, tarpit, deception)
 [+] C2      : Erebos V.3
 to be continued...
+```
